@@ -1,0 +1,6 @@
+id_venta,fecha,id_producto,nombre_producto,categoria,cantidad,precio,total,cod_region,nombre_region
+1,2025-10-01,1,Laptop Gamer,Electronica,2,1200,2400,R1,Buenos Aires
+2,2025-10-01,2,Mouse Optico,Accesorios,5,25,125,R2,Cordoba
+3,2025-10-02,3,Teclado Mecanico,Accesorios,3,80,240,R4,Misiones
+4,2025-10-02,5,Smartphone,Telefonia,1,900,900,R3,Mendoza
+5,2025-10-03,4,Monitor Led,Electronica,2,300,600,R2,Cordoba
